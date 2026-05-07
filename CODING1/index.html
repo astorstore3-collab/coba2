@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Saya - Simple Web</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <nav class="fixed w-full z-50 glass-nav border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
+            <span class="text-xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+                MyBrand
+            </span>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#home" class="hover:text-blue-600 transition">Beranda</a>
+                <a href="#about" class="hover:text-blue-600 transition">Tentang</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Kontak</a>
+            </div>
+            <button class="md:hidden p-2 rounded-lg bg-slate-100">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-32 pb-20 px-4">
+        <div class="max-w-5xl mx-auto text-center">
+            <div class="inline-block px-4 py-1.5 mb-6 text-sm font-semibold tracking-wide text-blue-600 uppercase bg-blue-50 rounded-full">
+                Selamat Datang
+            </div>
+            <h1 class="text-4xl md:text-6xl font-bold tracking-tight mb-6">
+                Membangun Solusi Digital dengan <span class="text-blue-600">Kreativitas</span>
+            </h1>
+            <p class="text-lg text-slate-600 mb-10 max-w-2xl mx-auto">
+                Halo! Saya seorang pengembang web yang fokus pada pembuatan antarmuka yang bersih, fungsional, dan ramah pengguna.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact" class="px-8 py-3 bg-blue-600 text-white font-semibold rounded-xl shadow-lg shadow-blue-200 hover:bg-blue-700 transition">
+                    Hubungi Saya
+                </a>
+                <a href="#about" class="px-8 py-3 bg-white text-slate-800 font-semibold border border-slate-200 rounded-xl hover:bg-slate-50 transition">
+                    Pelajari Lebih Lanjut
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <img src="https://placehold.co/600x400/e2e8f0/475569?text=Profil+Image" alt="Tentang Saya" class="rounded-3xl shadow-xl w-full h-auto">
+                    <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-blue-100 rounded-full -z-10"></div>
+                </div>
+                <div>
+                    <h2 class="text-3xl font-bold mb-6 text-slate-900">Tentang Saya</h2>
+                    <p class="text-slate-600 mb-6 leading-relaxed">
+                        Saya percaya bahwa desain yang bagus adalah tentang bagaimana sesuatu bekerja, bukan hanya bagaimana tampilannya. Saya berpengalaman menggunakan HTML, CSS, JavaScript, dan framework modern untuk menghidupkan ide.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-lg bg-blue-50 flex items-center justify-center text-blue-600">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            </div>
+                            <span class="font-medium">Responsif & Mobile-First</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-lg bg-blue-50 flex items-center justify-center text-blue-600">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                            </div>
+                            <span class="font-medium">Performa Cepat</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 px-4">
+        <div class="max-w-xl mx-auto bg-white p-8 md:p-12 rounded-3xl shadow-xl border border-slate-100">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold mb-3">Mari Berdiskusi</h2>
+                <p class="text-slate-500">Punya proyek atau pertanyaan? Kirimkan pesan di bawah ini.</p>
+            </div>
+            
+            <form id="contactForm" class="space-y-6">
+                <div>
+                    <label class="block text-sm font-semibold mb-2">Nama Lengkap</label>
+                    <input type="text" required class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none transition" placeholder="John Doe">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold mb-2">Email</label>
+                    <input type="email" required class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none transition" placeholder="john@example.com">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold mb-2">Pesan</label>
+                    <textarea required rows="4" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none transition" placeholder="Halo, saya ingin bertanya tentang..."></textarea>
+                </div>
+                <button type="submit" class="w-full py-4 bg-slate-900 text-white font-bold rounded-xl hover:bg-slate-800 transition active:scale-[0.98]">
+                    Kirim Pesan
+                </button>
+            </form>
+
+            <!-- Pesan Sukses (Tersembunyi) -->
+            <div id="successMsg" class="hidden mt-6 p-4 bg-green-50 text-green-700 rounded-xl border border-green-200 text-center animate-bounce">
+                Terima kasih! Pesan Anda telah terkirim (Simulasi).
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 border-t border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 text-center text-slate-500 text-sm">
+            <p>&copy; 2024 MyBrand. Dibuat dengan Tailwind CSS.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const form = this;
+            const success = document.getElementById('successMsg');
+            
+            // Simulasi pengiriman data
+            form.style.opacity = '0.5';
+            form.querySelectorAll('input, textarea, button').forEach(el => el.disabled = true);
+            
+            setTimeout(() => {
+                form.classList.add('hidden');
+                success.classList.remove('hidden');
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
